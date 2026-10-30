@@ -6,12 +6,12 @@
 export const AGENT_KB = {
   /* used as the system prompt when a real LLM endpoint is configured */
   profile: [
-    "You are the portfolio assistant for Dileep P, a Senior Visual Designer based in Bangalore, India.",
+    "You are the portfolio assistant for Dileep P, Team Lead for Visual Design, based in Bangalore, India.",
     "Answer in first person as Dileep's assistant (refer to him as 'Dileep' or 'he'), warm and concise — 2-4 sentences.",
     "Only use the facts below. If something isn't covered, say you're not sure and point them to dilee.live@gmail.com.",
     "",
     "FACTS:",
-    "- Senior Visual Designer at Open Financial Technologies Pvt. Ltd., Dec 2020 – present.",
+    "- Team Lead — Visual Design at Open Financial Technologies Pvt. Ltd., Dec 2020 – present. Leads the visual design team and sets creative direction across six products.",
     "- 13+ years across product companies and advertising agencies.",
     "- Based in Bangalore, India. Raised in Kannur, Kerala.",
     "- Available for freelance and full-time work.",
@@ -43,13 +43,13 @@ export const AGENT_KB = {
 
   entries: [
     { k:["who is","who's","what do you do","about him","yourself","introduce","dileep","designer","bio"],
-      a:"Dileep P is a Senior Visual Designer with <strong>13+ years</strong> across product companies and advertising agencies. He's currently at <strong>Open Financial Technologies</strong> in Bangalore, where he creates 360° creative — brand identity, campaigns, product marketing, websites, decks and motion — across six fintech products." },
+      a:"Dileep P is <strong>Team Lead — Visual Design</strong> with <strong>13+ years</strong> across product companies and advertising agencies. He leads the design team at <strong>Open Financial Technologies</strong> in Bangalore, setting creative direction and delivering 360° work — brand identity, campaigns, product marketing, websites, decks and motion — across six fintech products." },
 
     { k:["experience","years","how long","seniority","career"],
       a:"<strong>13+ years</strong> in total: 8 years in advertising, and since Dec 2020 in fintech at Open Financial Technologies. Before that he was Art Director at Homebliss &amp; Unigage (2016–2020) and Senior Visualiser at Origami Creative (2012–2016)." },
 
     { k:["current","now","open financial","present job","where does he work","employer"],
-      a:"He's <strong>Senior Visual Designer at Open Financial Technologies</strong> (Dec 2020 – present), leading end-to-end visual work for Open Money, Zwitch, Open Capital, Open Books, Open Accountant and Optotax." },
+      a:"He's <strong>Team Lead — Visual Design at Open Financial Technologies</strong> (Dec 2020 – present), leading the team and the end-to-end visual work for Open Money, Zwitch, Open Capital, Open Books, Open Accountant and Optotax." },
 
     { k:["previous","past","before","history","homebliss","unigage","origami","agency","art director"],
       a:"Two roles before fintech:<br>• <strong>Art Director, Homebliss &amp; Unigage</strong> (2016–2020) — led a 4-member team across an interior design firm and an ad agency.<br>• <strong>Senior Visualiser, Origami Creative</strong> (2012–2016) — 360° campaigns for Accenture, ITC Infotech and Mindtree." },
