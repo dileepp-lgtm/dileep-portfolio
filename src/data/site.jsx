@@ -8,7 +8,10 @@ export const PROFILE = {
   phoneHref: 'tel:+919742320825',
   behance: 'https://www.behance.net/dilee',
   linkedin: 'https://www.linkedin.com/in/dileep-p-52992859/',
-  resume: '/assets/files/Dileep-P-Resume.pdf',
+  /* ?v= is a cache-buster. The filename never changes, so browsers and CDNs
+     will happily keep serving an old copy after the PDF is replaced. Bump this
+     whenever the resume is updated. */
+  resume: '/assets/files/Dileep-P-Resume.pdf?v=2026-11',
   headline: ['Vivid yet cultivated.', 'Minimal but roaring.'],
   sub: '13+ years across advertising and fintech — now leading the visual design team at Open Financial Technologies, shaping the identity of six products end to end.'
 };

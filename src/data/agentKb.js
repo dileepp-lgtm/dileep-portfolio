@@ -70,7 +70,7 @@ export const AGENT_KB = {
       a:"You can reach him on <a href=\"tel:+919742320825\">+91 97423 20825</a>, or email <a href=\"mailto:dilee.live@gmail.com\">dilee.live@gmail.com</a>." },
 
     { k:["resume","cv","download"],
-      a:"You can <a href=\"assets/files/Dileep-P-Resume.pdf\" download>download his resume here</a> — it's also the <em>Resume</em> button in the hero and contact sections." },
+      a:"You can <a href=\"/assets/files/Dileep-P-Resume.pdf?v=2026-11\" download>download his resume here</a> — it's also the <em>Resume</em> button in the hero and contact sections." },
 
     { k:["location","where","based","city","bangalore","relocate","remote"],
       a:"He's based in <strong>Bangalore, India</strong>, and originally from Kannur, Kerala." },
