@@ -51,7 +51,7 @@ export const EXPERIENCE = [
   {
     date: '2012 onward',
     org: 'Origami Creative Concepts Pvt. Ltd.',
-    role: 'Visualizer · Bangalore, India',
+    role: 'Senior Visualiser · Bangalore, India',
     chips: ['Print Design', 'Outdoor', 'Packaging', 'Pitch Decks', 'Client Presentations']
   }
 ];
