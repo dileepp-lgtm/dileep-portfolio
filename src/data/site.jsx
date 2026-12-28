@@ -1,6 +1,6 @@
 export const PROFILE = {
   name: 'Dileep P',
-  role: 'Team Lead — Visual Design',
+  role: 'Senior Visual Designer',
   location: 'Bangalore, India',
   company: 'Open Financial Technologies',
   email: 'dileep.p@bankopen.co',
@@ -11,9 +11,9 @@ export const PROFILE = {
   /* ?v= is a cache-buster. The filename never changes, so browsers and CDNs
      will happily keep serving an old copy after the PDF is replaced. Bump this
      whenever the resume is updated. */
-  resume: '/assets/files/Dileep-P-Resume.pdf?v=2026-11',
+  resume: '/assets/files/Dileep-P-Resume.pdf?v=2026-12',
   headline: ['Vivid yet cultivated.', 'Minimal but roaring.'],
-  sub: '13+ years across advertising and fintech — now leading the visual design team at Open Financial Technologies, shaping the identity of six products end to end.'
+  sub: '13+ years crafting brands, campaigns and product experiences across advertising and fintech — now shaping the visual identity of multiple products at Open Financial Technologies.'
 };
 
 export const NAV = [
@@ -24,8 +24,8 @@ export const NAV = [
 ];
 
 export const ABOUT = [
-  "I lead the visual design team at <strong>Open Financial Technologies</strong>, where I set the creative direction for six fintech products and turn it into work that ships — brand, campaigns, websites, decks, social and print.",
-  "Thirteen years in advertising and product taught me the craft; leading a team taught me to scale it. I still design daily, but the bigger job now is building systems other designers can run with, and raising the bar on what leaves the studio.",
+  "For over a decade I've worked in advertising and digital media — building brand campaigns, motion graphics and visual systems, then tearing them down to give them new life.",
+  "Today, at <strong>Open Financial Technologies</strong>, I shape the visual identity of multiple fintech products — from brand and campaigns to websites, decks, social and print.",
   "I believe in being <strong>vivid yet cultivated, and minimal but roaring</strong>. As much as I love colour, I think there's nothing as powerful as a well-edited greyscale image."
 ];
 
@@ -41,7 +41,7 @@ export const EXPERIENCE = [
   {
     date: '2021 — Present',
     org: 'Open Financial Technologies',
-    role: 'Team Lead — Visual Design · Bangalore, India',
+    role: 'Senior Visual Designer · Bangalore, India',
     products: ['Open Money', 'Zwitch', 'Open Capital', 'Open Books', 'Open Accountant', 'Optotax'],
     chips: ['Brand Design', 'Product Marketing', 'Campaigns', 'Landing Pages', 'Motion', 'Social', 'Sales Collateral', 'Design Systems']
   },

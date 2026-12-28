@@ -8,7 +8,7 @@ export default function About() {
         <div className="about-grid">
           <div className="reveal">
             <span className="eyebrow">About</span>
-            <h2 className="sec-title">Hi, I'm Dileep — a design leader with an art director's eye.</h2>
+            <h2 className="sec-title">Hi, I'm Dileep — an art director turned fintech visual designer.</h2>
             {ABOUT.map((p, i) => (
               <p key={i} dangerouslySetInnerHTML={{ __html: p }} />
             ))}
