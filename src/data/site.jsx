@@ -13,7 +13,7 @@ export const PROFILE = {
      whenever the resume is updated. */
   resume: '/assets/files/Dileep-P-Resume.pdf?v=2026-12',
   headline: ['Vivid yet cultivated.', 'Minimal but roaring.'],
-  sub: '13+ years crafting brands, campaigns and product experiences across advertising and fintech — now shaping the visual identity of multiple products at Open Financial Technologies.'
+  sub: '13+ years crafting brands, campaigns and product experiences across advertising and fintech — now Senior Visual Designer at Open Financial Technologies, shaping the visual identity of multiple products.'
 };
 
 export const NAV = [

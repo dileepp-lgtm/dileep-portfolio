@@ -1,10 +1,9 @@
 import { Link } from 'react-router-dom';
 import { PROFILE } from '../data/site.jsx';
 
-/* desktop line break: keep "of multiple products at Open Financial
-   Technologies." on its own line; on mobile the .hb break is hidden so the
-   text wraps naturally */
-const [subHead, subTail] = PROFILE.sub.split(/ (?=of multiple products)/);
+/* desktop line break: break at the em dash so the role sits on its own line;
+   on mobile the .hb break is hidden so the text wraps naturally */
+const [subHead, subTail] = PROFILE.sub.split(/ (?=now Senior Visual Designer)/);
 
 export default function Hero() {
   return (
