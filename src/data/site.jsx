@@ -11,7 +11,7 @@ export const PROFILE = {
   /* ?v= is a cache-buster. The filename never changes, so browsers and CDNs
      will happily keep serving an old copy after the PDF is replaced. Bump this
      whenever the resume is updated. */
-  resume: '/assets/files/Dileep-P-Resume.pdf?v=2026-12',
+  resume: '/assets/files/Dileep-P-Resume.pdf?v=2026-12-28',
   headline: ['Vivid yet cultivated.', 'Minimal but roaring.'],
   sub: '13+ years crafting brands, campaigns and product experiences across advertising and fintech — now Senior Visual Designer at Open Financial Technologies, shaping the visual identity of multiple products.'
 };
